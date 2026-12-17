@@ -81,8 +81,8 @@ hyperliquid-copy-bot/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lovemegen/hyperliquid-copy-trading-Bot
-   cd hyperliquid-copy-trading-Bot
+   git clone https://github.com/lovemegen/hyperliquid-copy-trading-bot
+   cd hyperliquid-copy-trading-bot
    ```
 
 2. **Configure environment variables**
